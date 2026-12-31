@@ -1,0 +1,8 @@
+text/
+.demo-library/
+__pycache__/
+.DS_Store
+*.epub
+*.pdf
+*.mobi
+*.azw3
